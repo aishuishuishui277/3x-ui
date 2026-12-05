@@ -236,5 +236,83 @@
       "xray_sha256": "a27e3f95ab6ce270956d0cecd32eda4686a811afc71c64a6a734a3dede14883e",
       "official_archive_sha256": "0ddfa4702f595442e2962acd81addc768fdacaa4ff2672c971a0463dae744916"
     }
+  },
+  {
+    "version": "v3.12.0",
+    "commit": "0ed4e0355cf1fe94a396d60cb637745a2ded28ec",
+    "layout": "registry",
+    "files": {
+      "internal/web/service/panel/sponsor.go": "06b99b841e9ff5be926290f506edd5aaf4e77a4faf7d7d282c93c6aba463b914",
+      "internal/web/service/panel/sponsor_test.go": "e82f97146d33c86d40174ca87f98a4d7a93befd4872121567f8b25b581b0ada0",
+      "frontend/src/api/queries/useSponsorsQuery.ts": "ecace055bced670727c6584cabd9fe0fa682cd05b34234ff6a297a23af675a0b",
+      "frontend/src/components/sponsor/SponsorSlot.tsx": "7cac62e0f7e0e5d067f5870aa22c1da2bb5a0f34a4bb551f17cd71e8629c110d",
+      "frontend/src/pages/sponsors/SponsorsPage.tsx": "202906b75e3a5f2ca2d4e392168351edcba4196c0bbf34efb92ff36f1a11c230",
+      "frontend/src/test/navigation-contract.test.tsx": "2c91e697df7ebd331a346fd9bdb7f0bee0d8367abb390ac9ea2cdc64054a7ace"
+    },
+    "inventory": [
+      "frontend/src/api/queries/useSponsorsQuery.ts",
+      "frontend/src/api/queryKeys.ts",
+      "frontend/src/components/command-palette/CommandPalette.tsx",
+      "frontend/src/components/sponsor/SponsorCard.stories.tsx",
+      "frontend/src/components/sponsor/SponsorCard.tsx",
+      "frontend/src/components/sponsor/SponsorSlot.tsx",
+      "frontend/src/generated/examples.ts",
+      "frontend/src/generated/schemas.ts",
+      "frontend/src/generated/types.ts",
+      "frontend/src/generated/zod.ts",
+      "frontend/src/lib/sponsors.ts",
+      "frontend/src/pages/api-docs/endpoints.ts",
+      "frontend/src/pages/index/IndexPage.tsx",
+      "frontend/src/pages/login/LoginPage.tsx",
+      "frontend/src/pages/sponsors/SponsorsPage.tsx",
+      "frontend/src/routes/panelRoutes.tsx",
+      "frontend/src/test/sponsors.test.tsx",
+      "internal/web/controller/index.go",
+      "internal/web/service/client_bulk.go",
+      "internal/web/service/panel/sponsor.go"
+    ],
+    "surface": {
+      "frontend/src/api/queries/useSponsorsQuery.ts": "48e723b8c81256301b80fa2e0f18c2fd9b86028b14f909409a2783bbef7dcb91",
+      "frontend/src/api/queryKeys.ts": "c534d1db110a222e0ffbc76d7f50dc39b750f51fe071d48c639c8659f7bc1c2c",
+      "frontend/src/components/command-palette/CommandPalette.tsx": "9f0878a261260e83c9615dfe891cd0b6a889f50c7722670d58761f7dfc036e17",
+      "frontend/src/components/sponsor/SponsorCard.stories.tsx": "1ed2a7eb81482d95cb56c4cb8f757dc9151b68f65cc6de269eda6cdb61ba047c",
+      "frontend/src/components/sponsor/SponsorCard.tsx": "fe2c60b2c487936a310efc5f37c88a305a3305446a5ee56df83e69f76db4c544",
+      "frontend/src/components/sponsor/SponsorSlot.tsx": "8ba160209f4deff16f6b9967341a1273078dcab90321819b1b9d0a3e2136f913",
+      "frontend/src/generated/examples.ts": "75a5f3cc439503e9dc784fe2ab04d2cd9e36c1b05880f4a8c3f4877cf26594da",
+      "frontend/src/generated/schemas.ts": "fe81934315af8d9d30eb87a9b203aa14c4680cfdf588cd6600ab86496c859dc7",
+      "frontend/src/generated/types.ts": "2ebd3123a3dee510e5eb0692227e963a01bf028b50fe87fe8e2d24f0fb18533d",
+      "frontend/src/generated/zod.ts": "2dd79b3f908f1a5f1a5b8a58db587af15d0067d2eb364d1f41a33f9eeed63136",
+      "frontend/src/lib/sponsors.ts": "46680046ad27d7754408b6946ff750164912a6566cb9938bd8c2ac5a0cefff7c",
+      "frontend/src/pages/api-docs/endpoints.ts": "528ec550a0f3ef1c94b9d3d077c6f75df8a96f419e40ceb554be5d4fdb464171",
+      "frontend/src/pages/index/IndexPage.tsx": "31e1c99fb2b0b3113cbf29149ec2031c82257047445806ce0734ea1416194539",
+      "frontend/src/pages/login/LoginPage.tsx": "74a177cedd40572232e5576dd12f181b8239bc13d94b201472828b111024bc60",
+      "frontend/src/pages/sponsors/SponsorsPage.tsx": "c451107b246ba3dff59bc29df6e20fcdf1ec1299c74a0c210401a5d6061d6b07",
+      "frontend/src/routes/panelRoutes.tsx": "7e2d3bce1fbadbef0b13ede27505af0d9921cbe56f6e2917537c15cff8b7fbcb",
+      "frontend/src/test/sponsors.test.tsx": "e0caae6f0d7f92fb59e268f1416cc5ca4ad01095a0d27b9948c34d52afadb359",
+      "internal/web/controller/index.go": "ef3ac735136d46f7c420b6dc7939156373a75feb52431d7775cdc8233abbaa3e",
+      "internal/web/service/client_bulk.go": "34e5be74a2624a279c6b434e4eb9313730248cc59dc25998770135689e823ad6",
+      "internal/web/service/panel/sponsor.go": "c0097126b663d65db170cfad122aaedc1319f3ee8fe6bbc25a56979237f151c3"
+    },
+    "translations": {
+      "internal/web/translation/ar-EG.json": "6a94596af04ba60aca3a4e7da50683336d566728ecd19c3b388a6c59978508cc",
+      "internal/web/translation/en-US.json": "4434619a5756feafa08bcc6e255039ead927549faf6f74c00487c7636d682291",
+      "internal/web/translation/es-ES.json": "7495e9ffaf32711b44a52a88e87658cd4ccaa5b4b0ddba3574cbceb9d506cb22",
+      "internal/web/translation/fa-IR.json": "c3820dab39c76ceb8ac4af6edbb3eb46437fea190cf54e2ede1db2fbb941ba33",
+      "internal/web/translation/id-ID.json": "8b356eb3f1edfea2f9cbfe195d6d04d9b4d038389242c5c8d70e8537e1b65d43",
+      "internal/web/translation/ja-JP.json": "9b466b20ad8a1226e56c59d7c0dbf9717f8ab27f4e7110c5fccd90285a42d3d0",
+      "internal/web/translation/pt-BR.json": "5869e769312182dcc3464444dccec56789f67753d619823f205ea5358dd8fa49",
+      "internal/web/translation/ru-RU.json": "00b9c109c27e7a318d8c1cae2f3b653b6664f2efc86b915e9a38e4e86b97940c",
+      "internal/web/translation/sk-SK.json": "2a3eec9eb818e6abd83c8af3ee25e791ed51bf53fe668fa1a070373a115d8380",
+      "internal/web/translation/tr-TR.json": "24df6f3246d4642ba9f45acc79319603d91c827e4801f60d4ab7723ae2c3e63e",
+      "internal/web/translation/uk-UA.json": "20aa5f477ac3d88409568816cc8cfa6cbb20a14f31c09fc00c290642dd3bb1ce",
+      "internal/web/translation/vi-VN.json": "d96c525ac1fa34df374c7c2a52ad270ea37584867f2548837bd29f717d1592e4",
+      "internal/web/translation/zh-CN.json": "2ede6ce95745884d9dbb6e178ebf5086b6a7c688a3bcc9d747e65a3fcf49e544",
+      "internal/web/translation/zh-TW.json": "c99fd7a41385328faef31e06509ca142e1dd67291bbe828668b30aa90bb3922e"
+    },
+    "bundle": {
+      "xray_version": "26.11.9",
+      "xray_sha256": "e87bce586acdb9136aa5b1f1d9c8db9f1ea1d145b6d86368c7f6f662f9f6a66d",
+      "official_archive_sha256": "1ec662ba9339c97e827e8f6ddf6f3487421203dc95151bb587f68399416bafd2"
+    }
   }
 ]

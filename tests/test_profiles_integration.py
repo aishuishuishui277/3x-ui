@@ -25,7 +25,7 @@ class ReviewedProfilesTests(unittest.TestCase):
         def check(d):
             sidebar=d/'frontend/src/layouts/AppSidebar.tsx'; before=P.read(sidebar)
             result=P.apply(d)
-            if 'v3.11.0' in result['profiles']:
+            if any(tag in ('v3.11.0', 'v3.12.0') for tag in result['profiles']):
                 self.assertEqual(before,P.read(sidebar))
                 self.assertIn('function DonateButton',P.read(sidebar))
                 self.assertIn('https://donate.sanaei.dev/',P.read(sidebar))
